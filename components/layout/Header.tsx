@@ -1,6 +1,7 @@
 // components/Header.tsx
 "use client"
 
+import Image from "next/image"
 import Link from "next/link"
 import { useEffect, useState } from "react"
 import { Menu, X, Github, Linkedin, Instagram } from "lucide-react"
@@ -36,7 +37,8 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 glass">
       <nav className="mx-auto flex max-w-6xl items-center gap-6 px-4 py-3">
-        <Link href="/" className="font-semibold tracking-wide" style={{ fontFamily: "var(--font-mono)" }}>
+        <Link href="/" className="flex items-center gap-2 font-semibold tracking-wide" style={{ fontFamily: "var(--font-mono)" }}>
+          <Image src="/brand/jp-icon.svg" alt="" width={28} height={28} priority />
           einfachnurphu.io
         </Link>
 
