@@ -13,6 +13,7 @@ services:
     volumes:
       - .:/app
       - next_cache:/app/.next            # ✅ Next.js Build Cache
+      - node_modules_cache:/app/node_modules  # Abbild-Abhängigkeiten, nicht die vom Host
     working_dir: /app
     command: pnpm dev
     expose:
