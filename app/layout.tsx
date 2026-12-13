@@ -50,7 +50,7 @@ export const metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="de" className={`${inter.variable} ${jetbrains.variable} dark`}>
-      <body className="min-h-dvh bg-[#0e0e0f] text-white antialiased">
+      <body className="min-h-dvh bg-[#141414] text-white antialiased">
         {children}
       </body>
     </html>

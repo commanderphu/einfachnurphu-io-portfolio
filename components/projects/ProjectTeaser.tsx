@@ -33,7 +33,7 @@ export default function ProjectsTeaser() {
         <h2 className="text-2xl font-semibold">Projekte</h2>
         <Link
           href="/projects"
-          className="text-sm font-medium text-[var(--accent,#ff9100)] underline underline-offset-4"
+          className="text-sm font-medium text-[var(--accent,#FF6A00)] underline underline-offset-4"
         >
           Alle ansehen →
         </Link>
@@ -44,7 +44,7 @@ export default function ProjectsTeaser() {
           <Link
             key={c.slug}
             href={c.slug}
-            className="group rounded-2xl border border-white/10 bg-white/5 p-5 transition hover:border-[var(--accent,#ff9100)] hover:bg-white/10"
+            className="group rounded-2xl border border-white/10 bg-white/5 p-5 transition hover:border-[var(--accent,#FF6A00)] hover:bg-white/10"
           >
             <h3 className="text-lg font-semibold">{c.title}</h3>
             <p className="mt-2 text-sm text-white/80">{c.summary}</p>
@@ -58,7 +58,7 @@ export default function ProjectsTeaser() {
                 </span>
               ))}
             </div>
-            <div className="mt-4 text-sm text-[var(--accent,#ff9100)] opacity-0 transition group-hover:opacity-100">
+            <div className="mt-4 text-sm text-[var(--accent,#FF6A00)] opacity-0 transition group-hover:opacity-100">
               Mehr erfahren →
             </div>
           </Link>

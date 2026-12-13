@@ -5,7 +5,7 @@ import { motion } from "framer-motion"
 
 export default function NotFound() {
   return (
-    <main className="min-h-dvh flex flex-col items-center justify-center text-center px-6 bg-[#0e0e0f] text-white font-mono">
+    <main className="min-h-dvh flex flex-col items-center justify-center text-center px-6 bg-[#141414] text-white font-mono">
       <motion.h1
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}

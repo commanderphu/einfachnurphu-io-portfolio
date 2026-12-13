@@ -4,14 +4,14 @@
    🎨 Theme Tokens - Catppuccin Frappe Inspired
    ============================================ */
 @theme {
-  --color-accent: #ff9100;
-  --color-bg: #0e0e0f;
+  --color-accent: #FF6A00;
+  --color-bg: #141414;
   --color-dim: rgba(255, 255, 255, 0.65);
-  --color-card: #141415;
+  --color-card: #1B1B1B;
   --color-muted: #9aa0a6;
   --color-border: rgba(255, 255, 255, 0.08);
   --color-text-primary: #ffffff;
-  --color-text-secondary: #b6bac2;
+  --color-text-secondary: #BBBBBB;
   --color-code-bg: #303446;
   --color-code-border: #414559;
   --color-success: #a6d189;
@@ -21,14 +21,14 @@
 
 :root {
   color-scheme: dark;
-  --accent: #ff9100;
-  --bg: #0e0e0f;
+  --accent: #FF6A00;
+  --bg: #141414;
   --dim: rgba(255, 255, 255, 0.65);
-  --card: #141415;
+  --card: #1B1B1B;
   --muted: #9aa0a6;
   --border: rgba(255, 255, 255, 0.08);
   --text-primary: #ffffff;
-  --text-secondary: #b6bac2;
+  --text-secondary: #BBBBBB;
   --code-bg: #303446;
   --code-border: #414559;
   --success: #a6d189;
@@ -178,12 +178,12 @@ pre {
     inset: 0;
     background: radial-gradient(
         900px 360px at 10% -20%,
-        rgba(255, 145, 0, 0.11),
+        rgba(255,106,0, 0.11),
         transparent 60%
       ),
       radial-gradient(
         700px 260px at 90% 0%,
-        rgba(255, 145, 0, 0.07),
+        rgba(255,106,0, 0.07),
         transparent 60%
       );
     mask-image: radial-gradient(
@@ -196,7 +196,7 @@ pre {
   }
 }
 .breadcrumb-glow {
-  text-shadow: 0 0 8px rgba(255, 145, 0, 0.4);
+  text-shadow: 0 0 8px rgba(255,106,0, 0.4);
 }
 
 /* ============================================
@@ -497,7 +497,7 @@ pre {
 
 .mdx-content .embed-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 30px rgba(255, 145, 0, 0.25);
+  box-shadow: 0 0 30px rgba(255,106,0, 0.25);
 }
 
 /* Media inside (iframe, blockquote, etc.) */
@@ -549,7 +549,7 @@ pre {
 
 .mdx-content .embed-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 30px rgba(255, 145, 0, 0.25);
+  box-shadow: 0 0 30px rgba(255,106,0, 0.25);
 }
 
 .mdx-content .embed-caption {
