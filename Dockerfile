@@ -2,10 +2,10 @@
 # 🧠 Next.js 15 + PNPM Dev Container mit Cache
 # Für lokale Entwicklung auf Cisco
 # ----------------------------------------
-FROM node:20-alpine
+FROM node:22-alpine
 
 # Install pnpm
-RUN npm install -g pnpm
+RUN npm install -g pnpm@10
 
 WORKDIR /app
 
@@ -26,7 +26,8 @@ USER node
 
 # Dependencies kopieren und installieren
 COPY --chown=node:node package.json pnpm-lock.yaml ./
-RUN pnpm install --frozen-lockfile
+# Dev-Container: Lockfile darf angepasst werden (pnpm-Config liegt in pnpm-workspace.yaml)
+RUN pnpm install --no-frozen-lockfile
 
 # App-Files kopieren
 COPY --chown=node:node . .
