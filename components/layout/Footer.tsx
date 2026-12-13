@@ -1,7 +1,7 @@
 import FollowMe from "@/components/ui/FollowMe"
 import Link from "next/link"
 
-const ACCENT = "var(--accent, #ff9100)"
+const ACCENT = "var(--accent, #FF6A00)"
 const year = new Date().getFullYear()
 
 export default function Footer() {
@@ -30,7 +30,7 @@ export default function Footer() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="hover:text-[color:var(--accent,#ff9100)] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/30 rounded"
+                className="hover:text-[color:var(--accent,#FF6A00)] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/30 rounded"
               >
                 {link.label}
               </Link>
@@ -50,11 +50,11 @@ export default function Footer() {
           {/* eslint-disable-next-line react/no-unescaped-entities */}
           <p className="text-xs text-white/50 font-mono flex justify-center items-center gap-1">
             Made with
-            <span className="text-[color:var(--accent,#ff9100)] motion-safe:animate-pulse [filter:drop-shadow(0_0_6px_rgba(255,145,0,.7))]">
+            <span className="text-[color:var(--accent,#FF6A00)] motion-safe:animate-pulse [filter:drop-shadow(0_0_6px_rgba(255,106,0,.7))]">
               ❤️
             </span>
             and
-            <span className="text-[color:var(--accent,#ff9100)] [filter:drop-shadow(0_0_6px_rgba(255,145,0,.7))]">
+            <span className="text-[color:var(--accent,#FF6A00)] [filter:drop-shadow(0_0_6px_rgba(255,106,0,.7))]">
               ☕
             </span>
             somewhere between code & chaos.

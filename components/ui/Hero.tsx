@@ -46,7 +46,7 @@ export default function Hero() {
         <div className="absolute inset-0 blur-3xl [mask-image:radial-gradient(60%_60%_at_50%_30%,#000,transparent)]"
              style={{
                background:
-                 "radial-gradient(40% 40% at 20% 10%, rgba(255,145,0,.20), transparent 60%), radial-gradient(35% 35% at 80% 20%, rgba(255,145,0,.12), transparent 60%)"
+                 "radial-gradient(40% 40% at 20% 10%, rgba(255,106,0,.20), transparent 60%), radial-gradient(35% 35% at 80% 20%, rgba(255,106,0,.12), transparent 60%)"
              }} />
         {/* subtle animated bolt */}
         <div className="absolute left-1/2 top-1/3 -translate-x-1/2 h-64 w-[2px] origin-top opacity-30 animate-bolt"
@@ -62,7 +62,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: .4 }}
         >
-          <span className="text-[var(--accent,#ff9100)]">$</span> whoami
+          <span className="text-[var(--accent,#FF6A00)]">$</span> whoami
           <span className="ml-2">joshua@phu — admin • dev • creator</span>
         </motion.p>
 
@@ -79,14 +79,14 @@ export default function Hero() {
         {/* Typewriter line */}
         <div className="mt-2 flex items-center justify-center">
           <motion.p
-            className="font-mono text-base text-[var(--accent,#ff9100)]"
+            className="font-mono text-base text-[var(--accent,#FF6A00)]"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: .3 }}
             aria-live="polite"
           >
             {typed}
-            {!prefersReduced && <span className="ml-1 inline-block h-5 w-[2px] align-[-2px] bg-[var(--accent,#ff9100)] animate-cursor" />}
+            {!prefersReduced && <span className="ml-1 inline-block h-5 w-[2px] align-[-2px] bg-[var(--accent,#FF6A00)] animate-cursor" />}
           </motion.p>
         </div>
 
@@ -109,7 +109,7 @@ export default function Hero() {
           transition={{ delay: .45, duration: .5 }}
         >
       
-          <Link href="/projects" className="rounded-2xl bg-[var(--accent,#ff9100)] px-5 py-3 font-medium text-black hover:brightness-110">
+          <Link href="/projects" className="rounded-2xl bg-[var(--accent,#FF6A00)] px-5 py-3 font-medium text-black hover:brightness-110">
             Projekte ansehen
           </Link>
           <Link href="/contact" className="rounded-2xl border border-white/20 px-5 py-3 font-medium text-white/80 hover:bg-white/5">

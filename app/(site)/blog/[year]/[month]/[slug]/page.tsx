@@ -35,7 +35,7 @@ export default async function PostPage({
         className="pointer-events-none fixed inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(60% 40% at 50% -10%, rgba(255,145,0,0.15), transparent 60%)",
+            "radial-gradient(60% 40% at 50% -10%, rgba(255,106,0,0.15), transparent 60%)",
         }}
       />
 

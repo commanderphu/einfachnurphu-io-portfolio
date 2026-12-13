@@ -7,7 +7,7 @@ type Props = {
 const colors: Record<NonNullable<Props["type"]>, { ring: string; bg: string; dot: string; }> = {
   note: { ring: "border-white/15", bg: "bg-white/5", dot: "bg-white/60" },
   tip:  { ring: "border-[color:oklch(75%_0.13_75)]/30", bg: "bg-[color:oklch(22%_0.06_75)]", dot: "bg-[color:oklch(75%_0.13_75)]" },
-  warn: { ring: "border-[var(--accent)]/40", bg: "bg-[color-mix(in oklab,var(--accent) 16%, #0e0e0f)]", dot: "bg-[var(--accent)]" },
+  warn: { ring: "border-[var(--accent)]/40", bg: "bg-[color-mix(in oklab,var(--accent) 16%, #141414)]", dot: "bg-[var(--accent)]" },
 }
 
 export default function Callout({ type = "note", title, children }: Props) {

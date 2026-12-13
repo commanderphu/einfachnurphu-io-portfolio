@@ -10,8 +10,8 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#232223",
-        accent: "#ff9100",
+        bg: "#141414",
+        accent: "#FF6A00",
         text: "#ffffff",
         frappe: {
           base: "#303446",

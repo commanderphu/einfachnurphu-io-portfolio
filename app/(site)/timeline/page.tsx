@@ -70,7 +70,7 @@ export default function TimelinePage() {
             transition={{ delay: i * 0.05 }}
             className="pl-6 pb-10 relative"
           >
-            <span className="absolute left-[-0.35rem] top-1.5 h-2.5 w-2.5 rounded-full bg-[var(--accent,#ff9100)]" />
+            <span className="absolute left-[-0.35rem] top-1.5 h-2.5 w-2.5 rounded-full bg-[var(--accent,#FF6A00)]" />
             <p className="text-sm text-white/60">{item.date}</p>
             <h2 className="text-lg font-semibold">{item.title}</h2>
             <p className="text-white/80 text-sm leading-relaxed">{item.desc}</p>
