@@ -34,11 +34,6 @@ const TIMELINE = [
     desc: "Führung & Organisation, Kommunikation zwischen Abteilungen.",
   },
   {
-    date: "2025",
-    title: "Gründung von K.I.T. Solutions",
-    desc: "IT mit Haltung – Open Source, fair, lokal. Nebenberuflicher Start in Koblenz.",
-  },
-  {
     date: "2025–2026",
     title: "Computacenter / Experis GmbH – Junior-Techniker",
     desc: "Field-IT & Support, Kundenkontakt, Administration.",

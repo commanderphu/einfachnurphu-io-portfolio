@@ -25,16 +25,6 @@ export default function ResumePage() {
       ],
     },
     {
-      period: "Mai 2025 – heute",
-      role: "Inhaber",
-      company: "K.I.T. Solutions",
-      location: "Koblenz, DE",
-      bullets: [
-        "IT-Support für Privatkunden & KMU, Vor-Ort & Remote",
-        "Open-Source- & Linux-first Ansatz, Automatisierung & Wissensaufbau"
-      ],
-    },
-    {
       period: "Feb 2025 – Jul 2025",
       role: "Kommissionierer",
       company: "Lidl",

@@ -16,7 +16,7 @@ export default function AboutPage() {
 
       <p className="text-white/80 leading-relaxed">
         Ich bin <strong>Joshua Phu Kuhrau</strong> – Fachinformatiker für Systemintegration,
-        Entwickler, Musiker und Gründer von <strong>K.I.T. Solutions</strong>.
+        Entwickler, Musiker und Homelab-Bastler.
         Ich mag Systeme, die ruhig, robust und menschlich sind – genau wie gute Menschen.
         Wenn <strong>Barry Allen</strong> durch Central City rennt, bin ich der Typ,
         der die Server dahinter am Laufen hält. ⚡
@@ -30,14 +30,14 @@ export default function AboutPage() {
 
       <p className="text-white/80 leading-relaxed">
         IT ist für mich kein Job – sie ist mein Weg, Ordnung in Chaos zu bringen.
-        Ich baue Tools und Plattformen, die Menschen stärken:
-        von <strong>Workmate OS</strong> (mein HR-Toolkit),
-        über <strong>TravelTune</strong> (Reise & Storytelling),
-        bis hin zu <strong>Nerdcast</strong> (mein Podcast über Kultur, Musik und Tech).
+        Ich baue Tools, die Menschen stärken:
+        von <strong>TravelTune</strong> (Reise & Storytelling)
+        bis zu <strong>Nerdcast</strong> (mein Podcast über Kultur, Musik und Tech)
+        und einem Homelab, in dem ich ausprobiere, was im Alltag wirklich trägt.
       </p>
 
       <p className="text-white/80 leading-relaxed">
-        Als Visionär und CEO von K.I.T. Solutions glaube ich, dass 
+        Ich glaube, dass
          <strong> Technologie sauber, ethisch und offen</strong> sein muss.
         Mein Motto: <strong>„IT darf nicht schmutzig sein.“</strong>
         Für mich heißt das: Transparenz statt Tracking, Qualität statt Quantität,

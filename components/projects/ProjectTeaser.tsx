@@ -4,13 +4,6 @@ type Card = { title: string; slug: string; summary: string; tags: string[] }
 
 const CARDS: Card[] = [
   {
-    title: "Workmate",
-    slug: "/projects/workmate",
-    summary:
-      "HR/Backoffice-Toolkit: Personalakten, Reminders, Abwesenheiten. FastAPI + Postgres.",
-    tags: ["FastAPI", "Postgres", "Vue/React"],
-  },
-  {
     title: "Nerdcast",
     slug: "/projects/nerdcast",
     summary:

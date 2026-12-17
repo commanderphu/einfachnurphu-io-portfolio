@@ -26,7 +26,7 @@ Hier findest du alles, was mich antreibt: IT, Design, Open Source und ehrliche P
 | `/app/page.tsx` | Hero + Projekte-Teaser |
 | `/app/(site)/about` | Über mich + Profilbild |
 | `/app/(site)/timeline` | Werdegang & Flash-Story |
-| `/app/(site)/projects` | Workmate · Nerdcast · TravelTune · Manga Inventory |
+| `/app/(site)/projects` | Homelab · Nerdcast · TravelTune · Manga Inventory |
 | `/app/(site)/blog` | MDX-basierte Blogposts (Velite Content) |
 | `/app/(site)/links` | Linktree-artige Übersicht (u.a. Spotify-Playlists) |
 | `/app/(site)/resume` | Lebenslauf |
@@ -54,7 +54,6 @@ Keine Cloud-Abhängigkeit, kein Vendor-Lock-in – nur saubere IT mit Haltung.
 
 | Projekt | Beschreibung |
 |----------|---------------|
-| **Workmate** | HR-Tool für Personalakten, Reminders und Urlaubsverwaltung (FastAPI + Postgres) |
 | **Nerdcast** | Persönlicher Podcast über Tech, Popkultur und Mental Health |
 | **TravelTune** | Reise- und Festivalprojekt mit Jessica – Musik, Roadtrips & Nerdmomente |
 | **Manga Inventory** | Tool zur digitalen Verwaltung der eigenen Manga-Sammlung |
@@ -81,7 +80,6 @@ Erstellt, verwaltet und bereinigt Blogposts inklusive OG-Images & Velite-Builds.
 
 ## 📸 Visual Identity
 
-- **Logo (K.I.T. Solutions):** Skyline + Text „KIT IT KOBLENZ“  
 - **Brandfarben:** Dunkelgrau `#232223`, Akzent `#ff9100`, Weiß  
 - **Theme:** Catppuccin Frappe Green  
 - **Profilbild:** `/public/images/joshua-phu.jpg` (rund, abgedunkelt, Orange-Glow)
@@ -134,7 +132,7 @@ und lokal unter `/public/og/*.webp` gespeichert.
 
 ## 📜 Lizenz
 
-Dieses Projekt ist Teil der persönlichen Marke **Joshua Phu / K.I.T. Solutions**.
+Dieses Projekt ist Teil der persönlichen Marke **Joshua Phu**.
 
 * Inhalte dürfen mit Quellenangabe genutzt werden.
 * Code-Snippets unter **MIT-Lizenz**.
@@ -144,5 +142,5 @@ Dieses Projekt ist Teil der persönlichen Marke **Joshua Phu / K.I.T. Solutions*
 ## ⚡ Autor
 
 **Joshua Phu Kuhrau**
-K.I.T. Solutions · einfachnurphu.io
+einfachnurphu.io
 IT-Supporter · Developer · Nerd · Flash-Fan

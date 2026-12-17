@@ -17,7 +17,6 @@ import {
   faMusic,
   faChartSimple,
   faGlobe,
-  faBriefcase,
 } from "@fortawesome/free-solid-svg-icons"
 import { Link as LinkIcon, Check } from "lucide-react"
 import { useState } from "react"
@@ -28,13 +27,6 @@ const sections = [
     items: [
       { name: "GitHub", url: "https://github.com/commanderphu", icon: faGithub },
       { name: "Portfolio", url: "https://einfachnurphu.io", icon: faGlobe },
-    ],
-  },
-  {
-    category: "K.I.T Solutions",
-    items: [
-      { name: "Instagram – K.I.T.", url: "https://instagram.com/kit-it-koblenz", icon: faInstagram },
-      { name: "Website – K.I.T.", url: "https://kit-it-koblenz.de", icon: faBriefcase },
     ],
   },
   {

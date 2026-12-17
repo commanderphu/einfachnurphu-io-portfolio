@@ -9,8 +9,8 @@ export default function AboutMission() {
           Ich baue Tools, die schnell, robust und stressfrei sind.
         </p>
         <p className="mt-2 text-white/80">
-          <strong>Vision:</strong> K.I.T. Solutions als die ethische IT-Alternative in Koblenz:
-          Open-Source-first, BYOD-freundlich, sicher und verständlich für Nicht-Nerds.
+          <strong>Vision:</strong> IT, die man versteht:
+          Open-Source-first, sicher und verständlich auch für Nicht-Nerds.
         </p>
 
         <ul className="mt-6 grid gap-2 sm:grid-cols-2 text-sm text-white/70">
