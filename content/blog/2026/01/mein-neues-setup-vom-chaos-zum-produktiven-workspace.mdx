@@ -52,7 +52,6 @@ Hier laufen **23+ Docker-Container** im Produktivbetrieb:
 - **Cloudflared** – Sicherer Tunnel für externe Erreichbarkeit
 
 **Anwendungen:**
-- **Workmate OS** – Mein eigenes HR/Backoffice-Tool (FastAPI + Vue 3)
 - **N8N** – Workflow-Automatisierung
 - **Guacamole** – Clientless Remote Desktop
 - **Uptime Kuma** – Service-Monitoring (hinter OAuth2-Proxy)
@@ -145,7 +144,6 @@ Internet
               │             ├─── Caddy Reverse Proxy (:80, :443)
               │             ├─── Keycloak (SSO/OAuth2)
               │             ├─── PostgreSQL (Shared DB)
-              │             ├─── Workmate Backend + UI
               │             ├─── N8N, Guacamole, Code Server
               │             └─── Uptime Kuma, Navidrome, ...
               │
@@ -172,13 +170,13 @@ Früher musste ich mich durch Verzeichnisse hangeln. Heute:
 
 ```bash
 # Projekt öffnen
-pj workmate    # → cd + automatisches Öffnen in tmux/vim
+pj homelab    # → cd + automatisches Öffnen in tmux/vim
 
 # Fuzzy-Search durch alle Projekte
 proj           # → fzf-Interface für schnelle Auswahl
 
 # Jump to Project (zoxide)
-j workmate     # → Intelligenter cd-Sprung
+j homelab     # → Intelligenter cd-Sprung
 ```
 
 **Projekt-Setup:**
@@ -226,11 +224,6 @@ Die Umbau-Phase ist noch nicht abgeschlossen. Geplant sind:
 - [ ] Dotfiles-Repo vervollständigen
 - [ ] Ansible Playbooks für Workstation & Homelab
 - [ ] Projekt-Templates erweitern (Next.js, SvelteKit)
-
-**Business:**
-- [ ] Pitch Deck für K.I.T. Solutions finalisieren
-- [ ] Instagram Content-Plan umsetzen
-- [ ] Workmate OS öffentlich dokumentieren
 
 ---
 
