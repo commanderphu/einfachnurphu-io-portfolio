@@ -14,7 +14,7 @@ Hier findest du alles, was mich antreibt: IT, Design, Open Source und ehrliche P
 - **Tools:** PNPM · ESLint FlatConfig · Blog CLI · OG Image API  
 - **Designfarben:**  
   - Hintergrund: `#232223`  
-  - Akzent: `#ff9100`  
+  - Akzent: `#D6A419`  
   - Text: Weiß  
 
 ---
@@ -80,7 +80,7 @@ Erstellt, verwaltet und bereinigt Blogposts inklusive OG-Images & Velite-Builds.
 
 ## 📸 Visual Identity
 
-- **Brandfarben:** Dunkelgrau `#232223`, Akzent `#ff9100`, Weiß  
+- **Brandfarben:** Dunkelgrau `#232223`, Akzent `#D6A419`, Weiß  
 - **Theme:** Catppuccin Frappe Green  
 - **Profilbild:** `/public/images/joshua-phu.jpg` (rund, abgedunkelt, Orange-Glow)
 

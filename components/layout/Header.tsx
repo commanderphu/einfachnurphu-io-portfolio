@@ -37,9 +37,8 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 glass">
       <nav className="mx-auto flex max-w-6xl items-center gap-6 px-4 py-3">
-        <Link href="/" className="flex items-center gap-2 font-semibold tracking-wide" style={{ fontFamily: "var(--font-mono)" }}>
-          <Image src="/brand/jp-icon.svg" alt="" width={28} height={28} priority />
-          einfachnurphu.io
+        <Link href="/" aria-label="einfachnurphu – Startseite" className="flex items-center">
+          <Image src="/brand/einfachnurphu-wordmark.svg" alt="einfachnurphu" width={147} height={32} priority />
         </Link>
 
         {/* Desktop Nav */}

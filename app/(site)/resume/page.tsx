@@ -163,7 +163,7 @@ export default function ResumePage() {
         <div className="mt-4 flex flex-wrap gap-3">
           <a
             href="/Profile.pdf"
-            className="rounded-2xl bg-[var(--accent,#FF6A00)] px-5 py-3 font-medium text-black hover:brightness-110"
+            className="rounded-2xl bg-[var(--accent,#D6A419)] px-5 py-3 font-medium text-black hover:brightness-110"
           >
             PDF herunterladen
           </a>

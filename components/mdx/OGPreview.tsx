@@ -59,7 +59,7 @@ export function OGPreview({
           alt={`OG Preview – ${t}`}
           width={1200}
           height={630}
-          className="w-full rounded-xl border border-[#FF6A00]/30 shadow-[0_0_25px_rgba(255,106,0,0.1)]"
+          className="w-full rounded-xl border border-[#D6A419]/30 shadow-[0_0_25px_rgba(214,164,25,0.1)]"
           unoptimized
         />
         <figcaption className="mt-2 text-sm text-white/60 text-center">

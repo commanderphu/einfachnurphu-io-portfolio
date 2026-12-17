@@ -8,7 +8,7 @@ export default function DevBanner() {
     <div
       role="status"
       aria-label="Entwicklermodus aktiv – unveröffentlichte Inhalte sichtbar"
-      className="fixed bottom-5 right-5 z-[100] flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--card)]/70 px-4 py-2 text-sm text-[var(--accent)] shadow-[0_0_15px_rgba(255,106,0,0.25)] backdrop-blur-md animate-fade-in ring-soft select-none"
+      className="fixed bottom-5 right-5 z-[100] flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--card)]/70 px-4 py-2 text-sm text-[var(--accent)] shadow-[0_0_15px_rgba(214,164,25,0.25)] backdrop-blur-md animate-fade-in ring-soft select-none"
     >
       {/* 🧠 Pulsierender Punkt */}
       <div className="relative flex h-2 w-2">

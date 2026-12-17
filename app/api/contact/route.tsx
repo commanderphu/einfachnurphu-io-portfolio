@@ -36,7 +36,7 @@ export async function POST(req: Request) {
       embeds: [
         {
           title: "📩 Neue Kontaktanfrage",
-          color: 0xFF6A00,
+          color: 0xD6A419,
           description: "Neue Nachricht über das Kontaktformular.",
           fields: [
             { name: "👤 Name", value: name, inline: true },
@@ -71,7 +71,7 @@ export async function POST(req: Request) {
                     border: 1px solid #1e293b;">
 
           <!-- Header -->
-          <h2 style="color: #FF6A00; margin: 0 0 16px 0; font-size: 24px;">
+          <h2 style="color: #D6A419; margin: 0 0 16px 0; font-size: 24px;">
             Hey ${name},
           </h2>
 
@@ -84,8 +84,8 @@ export async function POST(req: Request) {
           <div style="
             margin: 24px 0;
             padding: 16px;
-            background: rgba(255,106,0,0.08);
-            border-left: 4px solid #FF6A00;
+            background: rgba(214,164,25,0.08);
+            border-left: 4px solid #D6A419;
             border-radius: 6px;
             color: #e2e8f0;
             font-size: 15px;
@@ -98,7 +98,7 @@ export async function POST(req: Request) {
           <!-- Footer -->
           <p style="font-size: 14px; line-height: 1.6; color: #94a3b8; margin-top: 28px;">
             Viele Grüße,<br>
-            <strong style="color: #FF6A00;">Joshua Phu</strong><br>
+            <strong style="color: #D6A419;">Joshua Phu</strong><br>
             <span style="color: #64748b;">einfachnurphu.io</span>
           </p>
 
@@ -108,17 +108,17 @@ export async function POST(req: Request) {
           <div style="text-align: center; margin-top: 24px;">
 
             <a href="https://einfachnurphu.io" 
-              style="color: #FF6A00; margin-right: 14px; text-decoration: none; font-size: 14px;">
+              style="color: #D6A419; margin-right: 14px; text-decoration: none; font-size: 14px;">
               🌐 Website
             </a>
 
             <a href="https://instagram.com/einfachnurphu"
-              style="color: #FF6A00; margin-right: 14px; text-decoration: none; font-size: 14px;">
+              style="color: #D6A419; margin-right: 14px; text-decoration: none; font-size: 14px;">
               📸 Instagram
             </a>
 
             <a href="https://github.com/commanderphu"
-              style="color: #FF6A00; text-decoration: none; font-size: 14px;">
+              style="color: #D6A419; text-decoration: none; font-size: 14px;">
               💻 GitHub
             </a>
           </div>
@@ -162,7 +162,7 @@ export async function POST(req: Request) {
       ">
 
         <!-- HEADER -->
-        <h2 style="margin: 0; color: #FF6A00; font-size: 26px; font-weight: 700;">
+        <h2 style="margin: 0; color: #D6A419; font-size: 26px; font-weight: 700;">
           📥 Neue Kontaktanfrage
         </h2>
         <p style="color: #94a3b8; margin: 6px 0 20px 0; font-size: 14px;">
@@ -171,15 +171,15 @@ export async function POST(req: Request) {
 
         <!-- USER DATA -->
         <div style="
-          background: rgba(255,106,0,0.06);
+          background: rgba(214,164,25,0.06);
           padding: 16px 20px;
           border-radius: 12px;
-          border-left: 4px solid #FF6A00;
+          border-left: 4px solid #D6A419;
           margin-bottom: 24px;
         ">
           <p style="margin: 0; line-height: 1.7;">
-            <strong style="color: #FF6A00;">👤 Name:</strong> ${name}<br>
-            <strong style="color: #FF6A00;">📧 E-Mail:</strong> ${email}
+            <strong style="color: #D6A419;">👤 Name:</strong> ${name}<br>
+            <strong style="color: #D6A419;">📧 E-Mail:</strong> ${email}
           </p>
         </div>
 
@@ -209,10 +209,10 @@ export async function POST(req: Request) {
           border: 1px solid #1e293b;
           color: #94a3b8;
         ">
-          <strong style="color:#FF6A00;">🌐 Browser:</strong><br>
+          <strong style="color:#D6A419;">🌐 Browser:</strong><br>
           ${userAgent}<br><br>
 
-          <strong style="color:#FF6A00;">🕒 Eingangszeit:</strong><br>
+          <strong style="color:#D6A419;">🕒 Eingangszeit:</strong><br>
           ${new Date().toLocaleString("de-DE")}
         </div>
 
@@ -221,7 +221,7 @@ export async function POST(req: Request) {
         <!-- FOOTER -->
         <p style="text-align:center; color:#64748b; font-size:13px; margin:0;">
           Diese Nachricht wurde automatisch über das Kontaktformular von
-          <strong style="color:#FF6A00;">einfachnurphu.io</strong> generiert.
+          <strong style="color:#D6A419;">einfachnurphu.io</strong> generiert.
         </p>
         <p style="text-align:center; color:#475569; font-size:12px; margin-top:6px;">
           © ${new Date().getFullYear()} einfachnurphu.io — All Rights Reserved

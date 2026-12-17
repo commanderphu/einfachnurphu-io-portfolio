@@ -34,7 +34,7 @@ Es gibt **keine Test-Suite** (kein Jest/Vitest, kein `test`-Script) — Korrekth
 
 ## Architektur
 
-**Next.js 15 App Router + TypeScript**, Styling über TailwindCSS v4 (Catppuccin-Frappe-Theme, Hintergrund `#232223`, Akzent `#ff9100`). Deployment-Ziel ist **Cloudflare Pages via OpenNext** (`open-next.config.ts`, `wrangler.toml`), nicht Vercel — der `deploy`-Script baut zusätzlich mit `@opennextjs/cloudflare`. Lokale Entwicklung läuft optional über Docker/`docker-compose.yml` (für Unraid-Setup).
+**Next.js 15 App Router + TypeScript**, Styling über TailwindCSS v4 (Catppuccin-Frappe-Theme, Hintergrund `#232223`, Akzent `#D6A419`). Deployment-Ziel ist **Cloudflare Pages via OpenNext** (`open-next.config.ts`, `wrangler.toml`), nicht Vercel — der `deploy`-Script baut zusätzlich mit `@opennextjs/cloudflare`. Lokale Entwicklung läuft optional über Docker/`docker-compose.yml` (für Unraid-Setup).
 
 ### Content-Pipeline (Velite)
 

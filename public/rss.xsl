@@ -14,7 +14,7 @@
           .wrap { max-width: 880px; margin: 0 auto; }
           h1 { font-size: 28px; margin: 0 0 8px; }
           p.desc { color: #bdbdbd; margin: 0 0 24px; }
-          a { color: #ff9100; text-decoration: none; }
+          a { color: #D6A419; text-decoration: none; }
           .meta { color: #9a9a9a; font-size: 12px; margin-bottom: 24px; }
           .item { border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 16px 18px; margin: 12px 0; background: rgba(255,255,255,.02); }
           .item h2 { font-size: 18px; margin: 0 0 6px; }

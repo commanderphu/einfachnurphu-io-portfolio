@@ -12,7 +12,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
         className="pointer-events-none fixed inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(800px 300px at 10% -10%, rgba(255,106,0,0.12), transparent 60%), radial-gradient(700px 260px at 90% 0%, rgba(255,106,0,0.06), transparent 60%)",
+            "radial-gradient(800px 300px at 10% -10%, rgba(214,164,25,0.12), transparent 60%), radial-gradient(700px 260px at 90% 0%, rgba(214,164,25,0.06), transparent 60%)",
           maskImage:
             "radial-gradient(900px 400px at 50% 0%, rgba(0,0,0,1), transparent 62%)",
         }}
