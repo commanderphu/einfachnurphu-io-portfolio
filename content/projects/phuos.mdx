@@ -1,0 +1,40 @@
+---
+title: "PhuOS – mein persönliches Dashboard"
+slug: "phuos"
+summary: "Eine zentrale Oberfläche für meinen Alltag: Tageslage, Aufgaben, Zuhause und Homelab auf einen Blick, mit passenden Aktionen daneben. Kein neues Betriebssystem, sondern eine Schicht über Diensten, die ich ohnehin nutze."
+tags: ["Dashboard", "Self-Hosting", "Homelab", "Android", "Persönliches Projekt"]
+tech: ["React", "Vite", "TypeScript", "TailwindCSS", "Fastify", "Flutter", "Home Assistant"]
+repo: "https://github.com/commanderphu/phu-dashboard"
+date: 2026-12-17
+featured: false
+status: "wip"
+---
+
+<Callout>🚧 **Work in Progress.** PhuOS ist ein persönliches Projekt für den eigenen Gebrauch. Es gibt keine Demo und kein Produkt dazu. Hier steht, wie ich darüber denke und wo es gerade steht.</Callout>
+
+**PhuOS** ist mein persönliches *Operating Environment*: eine Oberfläche, die zeigt, was heute wichtig ist, und gleich die nächste sinnvolle Aktion danebenlegt. Der Name täuscht ein bisschen – es ist **kein eigenes Betriebssystem**, und es ersetzt keine Anwendung, die schon gut ist.
+
+## Die Idee
+
+Meine Informationen liegen verstreut: Termine hier, Aufgaben dort, das Smart Home in einer eigenen App, der Zustand meiner Server wieder woanders. PhuOS legt eine ruhige Schicht darüber.
+
+> **Information + Kontext + passende Aktion.**
+
+Was ist los? Ist etwas zu tun? Was ist der nächste sinnvolle Schritt? Das ist der ganze Leitsatz.
+
+## Prinzipien
+
+- **Bestehendes weiterverwenden.** Aufgaben und Kalender bleiben in ihrer Anwendung, die Haussteuerung bleibt in Home Assistant. PhuOS zeigt an und verlinkt, es baut nichts doppelt.
+- **Keine zweite Datenhaltung.** Daten, die ein Quellsystem schon verwaltet, kopiere ich nicht.
+- **Wenig Reibung.** Eine kompakte Priorisierung statt Informationsflut, am Handy beim Kaffee genauso brauchbar wie am Rechner.
+- **Lesen und Steuern trennen.** Anzeigen ist harmlos, Aktionen werden bestätigt und abgesichert.
+
+## Woraus es besteht
+
+- **Dashboard** (React, Vite, TypeScript, TailwindCSS): Kacheln für den Tagesüberblick, die Zuhause-Ansicht, Briefing und Benachrichtigungen. Der Quellcode liegt auf [GitHub](https://github.com/commanderphu/phu-dashboard).
+- **Integrationsdienst** (Fastify, TypeScript): sammelt die Daten aus den einzelnen Diensten und stellt sie dem Dashboard bereit, unter anderem das tägliche Morgen-Briefing.
+- **Android-App** (Flutter): für unterwegs, mit dem Ziel, auch ohne Netz zu funktionieren, etwa bei Funklöchern.
+
+## Wo es gerade steht
+
+Das Grundgerüst steht: Die Kacheln „Auf einen Blick" und „Zuhause" laufen, das Briefing wird mit Aktion angezeigt, und es gibt klare Lade-, Fehler- und Offline-Zustände. Als Nächstes kommen eigene Modulansichten statt einer überladenen Startseite, abgesicherte Schnellaktionen und die Android-App.
