@@ -95,7 +95,6 @@ Erstellt, verwaltet und bereinigt Blogposts inklusive OG-Images & Velite-Builds.
 - [x] Blog CLI Workflow (create/update/list/publish/clean)  
 - [ ] Live Preview für Drafts (`pnpm blog preview`)  
 - [ ] CLI-Flags für Cover, Tags & Summary  
-- [ ] Integration in (Workmate)-Dashboard  
 - [ ] SEO-Meta & Social-Preview-Images  
 
 ---
