@@ -28,7 +28,7 @@ export function PostOG({ title, cover, icon, className }: PostOGProps) {
 
   return (
     <figure className={className ?? "my-8"}>
-      <div className="relative aspect-[16/9] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card)] shadow-[0_0_20px_rgba(255,106,0,0.1)]">
+      <div className="relative aspect-[16/9] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card)] shadow-[0_0_20px_rgba(214,164,25,0.1)]">
         <Image
           src={src}
           alt={`Preview – ${title}`}

@@ -78,7 +78,7 @@ export default function LinksPage() {
       <div
         aria-hidden
         className="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 w-80 h-80 rounded-full blur-3xl opacity-20"
-        style={{ background: "radial-gradient(circle, #FF6A00, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #D6A419, transparent 70%)" }}
       />
 
       {/* Header */}

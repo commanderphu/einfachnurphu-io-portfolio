@@ -52,17 +52,17 @@ export async function GET(req: Request) {
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(800px 300px at 10% -10%, rgba(255,106,0,0.22), transparent 70%), radial-gradient(900px 360px at 90% 20%, rgba(255,106,0,0.10), transparent 70%)",
+              "radial-gradient(800px 300px at 10% -10%, rgba(214,164,25,0.22), transparent 70%), radial-gradient(900px 360px at 90% 20%, rgba(214,164,25,0.10), transparent 70%)",
           }}
         />
 
         <div
           style={{
             fontSize: 80,
-            color: "#FF6A00",
+            color: "#D6A419",
             marginBottom: 16,
             zIndex: 10,
-            textShadow: "0 0 25px rgba(255,106,0,0.25)",
+            textShadow: "0 0 25px rgba(214,164,25,0.25)",
           }}
         >
           {icon}
@@ -76,7 +76,7 @@ export async function GET(req: Request) {
             color: "#f0f0f0",
             zIndex: 10,
             maxWidth: "90%",
-            textShadow: "0 0 25px rgba(255,106,0,0.15)",
+            textShadow: "0 0 25px rgba(214,164,25,0.15)",
           }}
         >
           {title}
@@ -112,7 +112,7 @@ export async function GET(req: Request) {
           }}
         >
           <span style={{ fontWeight: 500 }}>Joshua Phu</span>
-          <span style={{ color: "#FF6A00", fontWeight: 700 }}>
+          <span style={{ color: "#D6A419", fontWeight: 700 }}>
             einfachnurphu.io
           </span>
         </div>

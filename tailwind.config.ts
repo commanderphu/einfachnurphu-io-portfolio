@@ -11,7 +11,7 @@ const config: Config = {
     extend: {
       colors: {
         bg: "#141414",
-        accent: "#FF6A00",
+        accent: "#D6A419",
         text: "#ffffff",
         frappe: {
           base: "#303446",

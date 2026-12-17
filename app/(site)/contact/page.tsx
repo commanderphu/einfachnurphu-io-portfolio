@@ -69,7 +69,7 @@ export default function ContactPage() {
         <div className="sm:col-span-2">
           <button
             disabled={status === "loading"}
-            className="rounded-2xl bg-[var(--accent,#FF6A00)] px-5 py-3 font-medium text-black hover:brightness-110 disabled:opacity-60"
+            className="rounded-2xl bg-[var(--accent,#D6A419)] px-5 py-3 font-medium text-black hover:brightness-110 disabled:opacity-60"
           >
             {status === "loading" ? "Wird gesendet…" : "Abschicken"}
           </button>

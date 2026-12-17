@@ -4,7 +4,7 @@
    🎨 Theme Tokens - Catppuccin Frappe Inspired
    ============================================ */
 @theme {
-  --color-accent: #FF6A00;
+  --color-accent: #D6A419;
   --color-bg: #141414;
   --color-dim: rgba(255, 255, 255, 0.65);
   --color-card: #1B1B1B;
@@ -21,7 +21,7 @@
 
 :root {
   color-scheme: dark;
-  --accent: #FF6A00;
+  --accent: #D6A419;
   --bg: #141414;
   --dim: rgba(255, 255, 255, 0.65);
   --card: #1B1B1B;
@@ -178,12 +178,12 @@ pre {
     inset: 0;
     background: radial-gradient(
         900px 360px at 10% -20%,
-        rgba(255,106,0, 0.11),
+        rgba(214,164,25, 0.11),
         transparent 60%
       ),
       radial-gradient(
         700px 260px at 90% 0%,
-        rgba(255,106,0, 0.07),
+        rgba(214,164,25, 0.07),
         transparent 60%
       );
     mask-image: radial-gradient(
@@ -196,7 +196,7 @@ pre {
   }
 }
 .breadcrumb-glow {
-  text-shadow: 0 0 8px rgba(255,106,0, 0.4);
+  text-shadow: 0 0 8px rgba(214,164,25, 0.4);
 }
 
 /* ============================================
@@ -497,7 +497,7 @@ pre {
 
 .mdx-content .embed-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 30px rgba(255,106,0, 0.25);
+  box-shadow: 0 0 30px rgba(214,164,25, 0.25);
 }
 
 /* Media inside (iframe, blockquote, etc.) */
@@ -549,7 +549,7 @@ pre {
 
 .mdx-content .embed-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 30px rgba(255,106,0, 0.25);
+  box-shadow: 0 0 30px rgba(214,164,25, 0.25);
 }
 
 .mdx-content .embed-caption {
