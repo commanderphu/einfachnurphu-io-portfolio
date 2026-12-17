@@ -58,26 +58,6 @@ export default function ImpressumPage() {
           <p>Joshua Phu Kuhrau, Anschrift wie oben.</p>
         </div>
 
-        <div className="rounded-xl border border-white/10 bg-white/[.03] p-5">
-          <h2 className="mb-2 text-base font-semibold text-white">
-            Hinweis zu K.I.T. Solutions
-          </h2>
-          <p className="text-sm text-white/70">
-            Ich betreibe daneben das Gewerbe K.I.T. Solutions. Diese Seite hier
-            gehört nicht dazu – sie ist privat und dient der Darstellung meiner
-            Projekte. Für geschäftliche Angelegenheiten gilt der Auftritt unter{" "}
-            <a
-              className="text-[var(--accent)] underline underline-offset-2"
-              href="https://kit-it-koblenz.de"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              kit-it-koblenz.de
-            </a>{" "}
-            mit dem dortigen Impressum.
-          </p>
-        </div>
-
         <div className="space-y-4 text-sm text-white/70">
           <div>
             <h3 className="mb-1 font-semibold text-white/90">
