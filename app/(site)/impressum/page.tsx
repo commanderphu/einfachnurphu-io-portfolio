@@ -20,9 +20,16 @@ export default function ImpressumPage() {
             Angaben gemäß § 5 DDG
           </h2>
           <p className="font-semibold text-white">Joshua Phu Kuhrau</p>
-          <p>Dietzstraße 1</p>
-          <p>56073 Koblenz</p>
+          <p>c/o Online-Impressum 14268</p>
+          <p>Europaring 90</p>
+          <p>53757 Sankt Augustin</p>
           <p>Deutschland</p>
+          <p className="mt-2 text-sm text-dim">
+            Ladungsfähige Anschrift über den Impressumsservice
+            Online-Impressum.de (Clear-Media UG). Briefe bitte mit dem Zusatz
+            „c/o Online-Impressum 14268“ adressieren, sonst können sie nicht
+            zugeordnet werden.
+          </p>
         </div>
 
         <div>
@@ -45,6 +52,17 @@ export default function ImpressumPage() {
               einfachnurphu.io/contact
             </a>
           </p>
+          <p>
+            Zweiter Kontaktweg:{" "}
+            <a
+              className="text-[var(--accent)] underline underline-offset-2"
+              href="https://mein.online-impressum.de/einfachnurphu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              mein.online-impressum.de/einfachnurphu
+            </a>
+          </p>
           <p className="mt-2 text-sm text-dim">
             Anfragen bitte schriftlich. Ich antworte in der Regel innerhalb von
             zwei Werktagen.
@@ -56,6 +74,33 @@ export default function ImpressumPage() {
             Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
           </h2>
           <p>Joshua Phu Kuhrau, Anschrift wie oben.</p>
+        </div>
+
+        <div>
+          <h2 className="mb-3 text-lg font-semibold text-white">
+            Zuständige Aufsichtsbehörde
+          </h2>
+          <p>Medienanstalt Rheinland-Pfalz</p>
+          <p>
+            <a
+              className="text-[var(--accent)] underline underline-offset-2"
+              href="https://www.medienanstalt-rlp.de"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              medienanstalt-rlp.de
+            </a>
+          </p>
+        </div>
+
+        <div>
+          <h2 className="mb-3 text-lg font-semibold text-white">
+            Verbraucherstreitbeilegung
+          </h2>
+          <p>
+            Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren
+            vor einer Verbraucherschlichtungsstelle teilzunehmen.
+          </p>
         </div>
 
         <div className="space-y-4 text-sm text-white/70">
