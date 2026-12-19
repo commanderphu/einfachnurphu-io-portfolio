@@ -35,6 +35,7 @@ export default function Header() {
   const handleNavClick = () => setOpen(false)
 
   return (
+    <>
     <header className="sticky top-0 z-50 glass">
       <nav className="mx-auto flex max-w-6xl items-center gap-6 px-4 py-3">
         <Link href="/" aria-label="einfachnurphu – Startseite" className="flex items-center">
@@ -71,8 +72,11 @@ export default function Header() {
           {open ? <X size={18} /> : <Menu size={18} />}
         </button>
       </nav>
+    </header>
 
-      {/* Mobile Panel */}
+      {/* Mobile Panel: bewusst außerhalb des <header>. backdrop-blur (glass) macht
+          den Header sonst zum Bezugsrahmen für "fixed" – das Panel wäre nur so
+          hoch wie die Leiste und würde mit der Seite seitlich mitwandern. */}
       <div
         id="mobile-nav"
         role="dialog"
@@ -133,7 +137,7 @@ export default function Header() {
           </div>
         </div>
       </div>
-    </header>
+    </>
   )
 }
 
